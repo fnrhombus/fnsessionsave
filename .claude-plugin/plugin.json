@@ -1,0 +1,14 @@
+{
+  "name": "fnsessionsave",
+  "version": "0.1.0",
+  "description": "Save structured session summaries to project memory. Never lose context across sessions.",
+  "author": "fnrhombus",
+  "homepage": "https://github.com/fnrhombus/fnsessionsave",
+  "skills": [
+    {
+      "name": "save-session",
+      "description": "Save a structured summary of the current session to project memory",
+      "path": ".claude/skills/save-session/SKILL.md"
+    }
+  ]
+}
