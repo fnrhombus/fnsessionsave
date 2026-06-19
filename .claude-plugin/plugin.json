@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "Save structured session summaries to project memory. Never lose context across sessions.",
   "author": "fnrhombus",
-  "homepage": "https://github.com/fnrhombus/fnsessionsave",
+  "homepage": "https://github.com/fnclaude/sessionsave",
   "skills": [
     {
       "name": "save-session",
